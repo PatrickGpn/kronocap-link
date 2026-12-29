@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>KronoCap - Redirection Alerte</title>
+    <script>
+        // Récupère les paramètres de l'URL et redirige vers le protocole de l'application
+        window.onload = function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const data = urlParams.get('data');
+            if (data) {
+                const deepLink = "kronocap://alert?data=" + encodeURIComponent(data);
+                // Redirection automatique vers l'application
+                window.location.href = deepLink;
+            }
+        };
+    </script>
+</head>
+<body style="font-family: sans-serif; text-align: center; padding-top: 50px;">
+    <h2>🚨 Alerte KronoCap</h2>
+    <p>Ouverture de l'application en cours...</p>
+    <p><a id="manualLink" href="#" style="color: #1976D2; font-size: 18px;">Cliquez ici si l'application ne s'ouvre pas automatiquement</a></p>
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const data = urlParams.get('data');
+        if (data) {
+            const deepLink = "kronocap://alert?data=" + encodeURIComponent(data);
+            document.getElementById('manualLink').href = deepLink;
+        }
+    </script>
+</body>
+</html>

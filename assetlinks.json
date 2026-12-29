@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.kronocap.app",
+    "sha256_cert_fingerprints": [
+      "51:03:12:54:D1:C9:8B:0D:7E:47:8C:4D:5D:EA:8F:D1:E2:58:FD:76:4A:67:47:9A:56:9B:3D:AE:8E:D3:9D:76"
+    ]
+  }
+}]
